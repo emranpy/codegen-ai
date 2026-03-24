@@ -1,0 +1,17 @@
+# This is a config for E2B sandbox template.
+# You can use template ID (wml8tpvbavc6t9ke11ke) or template name (lovable-emran-next-js) to create a sandbox:
+
+# Python SDK
+# from e2b import Sandbox, AsyncSandbox
+# sandbox = Sandbox.create("lovable-emran-next-js") # Sync sandbox
+# sandbox = await AsyncSandbox.create("lovable-emran-next-js") # Async sandbox
+
+# JS SDK
+# import { Sandbox } from 'e2b'
+# const sandbox = await Sandbox.create('lovable-emran-next-js')
+
+team_id = "d3c42893-c942-422a-befb-2a61acaf7182"
+start_cmd = "compile_page.sh"
+dockerfile = "e2b.Dockerfile"
+template_name = "lovable-emran-next-js"
+template_id = "wml8tpvbavc6t9ke11ke"
